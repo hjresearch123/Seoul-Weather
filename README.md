@@ -17,6 +17,12 @@
 
 | 🌡️ Temperature | 🌤️ Weather | 💨 Wind | 🌡️ Feels Like |
 |:---:|:---:|:---:|:---:|
+| **10°C** | ☁️ Overcast | 11.0 m/s | 10°C |
+
+</div>
+
+---
+:|:---:|:---:|:---:|
 | **7°C** | 🌧️ Heavy Rain | 11.4 m/s | 7°C |
 
 </div>
