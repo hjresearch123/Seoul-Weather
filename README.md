@@ -17,6 +17,12 @@
 
 | 🌡️ Temperature | 🌤️ Weather | 💨 Wind | 🌡️ Feels Like |
 |:---:|:---:|:---:|:---:|
+| **7°C** | ⛅ Partly Cloudy | 7.7 m/s | 7°C |
+
+</div>
+
+---
+:|:---:|:---:|:---:|
 | **10°C** | 🌧️ Slight Rain | 11.1 m/s | 10°C |
 
 </div>
