@@ -17,6 +17,12 @@
 
 | 🌡️ Temperature | 🌤️ Weather | 💨 Wind | 🌡️ Feels Like |
 |:---:|:---:|:---:|:---:|
+| **-5°C** | 🌤️ Mainly Clear | 5.6 m/s | -5°C |
+
+</div>
+
+---
+:|:---:|:---:|:---:|
 | **-9°C** | ☀️ Clear Sky | 10.7 m/s | -9°C |
 
 </div>
